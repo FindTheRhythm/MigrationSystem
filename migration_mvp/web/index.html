@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Миграция данных</title>
+  <link rel="stylesheet" href="/ui.css">
+  <script defer src="/ui.js"></script>
+</head>
+<body>
+  <aside class="rail">
+    <a class="brand" href="/" aria-label="Миграция данных">
+      <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>Миграция<br>данных</span>
+    </a>
+    <div class="rail-navigation">
+      <button id="new" class="rail-button" hidden>Новая заявка <span aria-hidden="true">+</span></button>
+      <p class="rail-label">Журнал заявок</p>
+      <nav id="requests" aria-label="Журнал заявок"></nav>
+    </div>
+    <div class="rail-foot"><span class="local-dot"></span> Локальный стенд</div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span id="breadcrumb">Рабочее пространство</span>
+      <div class="identity"><span id="identity" hidden></span><button id="access" class="text-btn" hidden>Сменить роль</button></div>
+    </header>
+    <main>
+      <div id="notice" role="status" aria-live="polite" hidden></div>
+      <div id="app"></div>
+    </main>
+  </div>
+</body>
+</html>
